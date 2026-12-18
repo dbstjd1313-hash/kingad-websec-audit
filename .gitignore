@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / audit output
+report.json
+report.md
+*.local.json
+*.local.md
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
